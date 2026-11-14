@@ -6,6 +6,7 @@ randomize illumination, and export the nightmap ready to drop into OMSI's `night
 beside the original.
 
 **→ [https://hc2105.github.io/omsi-nightmap-tool/](https://hc2105.github.io/omsi-nightmap-tool/)**
+
 Hosted via GitHub Pages. First visit loads three small CDN libraries (Tailwind,
 three.js, Lucide icons) and then the app runs entirely in your browser — no
 account, no login, no telemetry. Sessions stay in your browser's memory; if you
