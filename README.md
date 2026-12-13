@@ -73,4 +73,4 @@ This repo intentionally ships one file. All state, all UI, all logic live in
 
 ## Credits
 
-Released by HC2105 @ TJ x HC Studio, 2026.
+Released by HC2105 @ [HKBTS](https://www.facebook.com/hkbustrainstudio), 2026.
